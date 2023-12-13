@@ -1,8 +1,8 @@
 # Android Retrofit
 
-##Add Dependencies
-    `"com.squareup.retrofit2:retrofit:2.9.0"`
-    `"com.squareup.retrofit2:converter-gson:2.9.0"`
+## Add Dependencies
+`"com.squareup.retrofit2:retrofit:2.9.0"`
+`"com.squareup.retrofit2:converter-gson:2.9.0"`
 
 ## Model Package
 Create a model package using the Json to Kotlin plugin.
