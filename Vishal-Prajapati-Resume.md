@@ -1,5 +1,5 @@
-# Nikhil Prajapati 
-*Android Developer*
+# Vishal Prajapati 
+*Mechanical Engineer*
 ## Summary
 Passionate Android Developer with expertise in Java and Kotlin. Proven experience in designing and implementing innovative mobile applications. Adept at collaborating with cross-functional teams to deliver high-quality solutions.
 I have enhanced my Android development skills, placing a strong emphasis on accountability and organization. Now, I'm eagerly seeking a new job in the field, armed with enthusiasm and optimism for my first professional role.
