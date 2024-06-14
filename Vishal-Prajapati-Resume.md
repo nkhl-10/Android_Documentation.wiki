@@ -28,21 +28,21 @@ I have enhanced my Android development skills, placing a strong emphasis on acco
 - Database: MySQL, PostgreSQL  
 - Collaboration: Team player, effective communication
 ## Education
-### Bachelor of Computer Application
-*Rudra Goswami College of Computer Application* | *2020 to 2023*
-### Master of Computer Application
-*R. B. INSTITUTE* | *2023 to 2025*
+### Bachelor of Commerce
+*C.U.SHAH Commerce College* | *2017 to 2020* 
+
+### 12th
+*HSC* | *2017* 
+
+### 10th
+*SSC* | *2015* 
+
 ## Projects
 ### Alphabook App
 - Developed a AlphaBook application in Kotlin.
-- Android app for selling and reselling old books! 
-## Certifications
-- Android Developer Nanodegree (Udacity)
-- Kotlin for Android Developers (Coursera)
-## GitHub
-[Nikhil Prajapati GitHub Profile](https://github.com/nkhl-10)
+- Android app for selling and reselling old books!  
 
 ## Contact
-- Email: nikboy010@gmail.com
-- Address: 57, Shivnadan Society,Manohar Villa, Nikol Naroda Road, Ahmedabad 
-- Phone No.: [7340382910](7340382910)
+- Email: vishalprajapati0901@gmail.com
+- Address: 57, Shivnadan Society, Manohar Villa, Nikol Naroda Road, Ahmedabad 
+- Phone No.: 7340382910
