@@ -44,5 +44,5 @@ I have enhanced my Android development skills, placing a strong emphasis on acco
 
 ## Contact
 - Email: nikboy010@gmail.com
-- LinkedIn: [Nikhil Prajapati LinkedIn Profile](https://www.linkedin.com/in/nikhil-prajapati-5076a0210/)
-- Phone No.: [9530301242](9530301242)
+- Address: 57, Shivnadan Society,Manohar Villa, Nikol Naroda Road, Ahmedabad 
+- Phone No.: [7340382910](7340382910)
