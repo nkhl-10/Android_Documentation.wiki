@@ -1,7 +1,7 @@
 # Vishal Prajapati 
 *Mechanical Engineer*
 ## Summary
-Passionate Mechanical Engineer with 5 Years of expertise in CNC LASER Machine operator( optional BENDING Machines operator) and approx 2 years of AUTOCAD software. Proven experience in designing and implementing innovative mechanical solutions. Adept at collaborating with cross-functional teams to deliver high-quality results. I have enhanced my mechanical engineering skills, placing a strong emphasis on accountability and organization.
+Passionate Mechanical Engineer with 5 Years of expertise in CNC LASER Machine operator(optional BENDING Machine operator) and approx 2 years of AUTOCAD software. Proven experience in designing and implementing innovative mechanical solutions. Adept at collaborating with cross-functional teams to deliver high-quality results. I have enhanced my mechanical engineering skills, placing a strong emphasis on accountability and organization.
 
 ## Skills
 - CAD Software : AutoCAD
@@ -28,7 +28,7 @@ Passionate Mechanical Engineer with 5 Years of expertise in CNC LASER Machine op
 ### 10th
 *SSC* | *2015* 
 
-## Projects with Company
+## Professional Experience with Project Highlights
 ### Sacmi Engineering PVT LTD 
 - Laser Cutting Job Works And Fabrication 
 ### REMA ENGINEERS 
