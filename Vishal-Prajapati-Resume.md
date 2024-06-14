@@ -9,20 +9,15 @@ Passionate Mechanical Engineer with 5 Years of expertise in CNC LASER Machine op
 - Manufacturing Processes: CNC Machine(Laser & Bending)
 
 ## Work Experience
-### Android Developer | Infraveo Technology 
-*Iskon Ahmedabad* | *July 2023 to August  2023*
-- Developed and maintained Android applications using Java and Kotlin.
-- Collaborated with UX/UI designers to implement visually appealing interfaces.
-- Integrated RESTful APIs for data retrieval and synchronization.
-### Junior Android Developer | Praxware Technology 
-*Panchwati Ahmedabad* | *July 2022 To July 2023*
- 
-##  Additional Skills
-- Programming Languages: PHP, Java, Kotlin, Python
-- Web Development: HTML, CSS, JavaScript 
-- Database: MySQL, PostgreSQL  
-- Collaboration: Team player, effective communication
+### CNC Laser Machine operator With AutoCAD 2D DraftsMan | Radiant Passive Fire systems 
+*Ahmedabad* | * December 2023 (Present)* 
 
+### CNC Laser Machine & Bending Machine operator With AutoCAD 2D DraftsMan | Sats Engineers
+*Bakrol Ahmedabad* | * December 2022 to December 2023*
+
+### CNC Laser Machine operator With AutoCAD 2D DraftsMan | Satchit Engineers
+*Vatva Ahmedabad* | * December 2019 to December 2022*
+  
 ## Education
 ### Bachelor of Commerce
 *C.U.SHAH Commerce College* | *2017 to 2020* 
@@ -39,13 +34,13 @@ Passionate Mechanical Engineer with 5 Years of expertise in CNC LASER Machine op
 ### REMA ENGINEERS 
 - Laser Cutting Job Works And Fabrication 
 ### L&T Construction
-- Door and Laser Cutting
+- Fire safety door and Laser Cutting
 ### Reliance
-- Laser Cutting Job Works And Fabrication
+-Fire safety door and Laser Cutting
 ### RUNWAL Group
-- Laser Cutting Job Works And Fabrication
+- Fire safety door and Laser Cutting
  
 ## Contact
 - Email: vishalprajapati0901@gmail.com
-- Address: 57, Shivnadan Society, Manohar Villa, Nikol Naroda Road, Ahmedabad 
-- Phone No : 7340382910
+- Address: 57, Shivnadan Society, Near By Manohar Villa, Nikol Naroda Road, Ahmedabad 
+- Phone No: 7340382910
