@@ -1,15 +1,13 @@
 # Vishal Prajapati 
 *Mechanical Engineer*
 ## Summary
-Passionate Android Developer with expertise in Java and Kotlin. Proven experience in designing and implementing innovative mobile applications. Adept at collaborating with cross-functional teams to deliver high-quality solutions.
-I have enhanced my Android development skills, placing a strong emphasis on accountability and organization. Now, I'm eagerly seeking a new job in the field, armed with enthusiasm and optimism for my first professional role.
+Passionate Mechanical Engineer with 5 Years of expertise in CNC LASER Machine operator( optional BENDING Machines operator) and approx 2 years of AUTOCAD software. Proven experience in designing and implementing innovative mechanical solutions. Adept at collaborating with cross-functional teams to deliver high-quality results. I have enhanced my mechanical engineering skills, placing a strong emphasis on accountability and organization.
+
 ## Skills
-- Programming Languages: Java, Kotlin
-- Android Development: Android Studio, SDK, Material Design
-- UI/UX Design: XML Layouts, ConstraintLayout
-- Database: SQLite, Room Persistence Library
-- Networking: Retrofit, Volley
-- Version Control: Git
+- CAD Software : AutoCAD
+- Mechanical Design: AutoCAD 2D Design 
+- Manufacturing Processes: CNC Machine(Laser & Bending)
+
 ## Work Experience
 ### Android Developer | Infraveo Technology 
 *Iskon Ahmedabad* | *July 2023 to August  2023*
@@ -18,15 +16,13 @@ I have enhanced my Android development skills, placing a strong emphasis on acco
 - Integrated RESTful APIs for data retrieval and synchronization.
 ### Junior Android Developer | Praxware Technology 
 *Panchwati Ahmedabad* | *July 2022 To July 2023*
-
-- Contributed to the development of Android apps, focusing on performance and user experience.
-- Implemented features such as push notifications and in-app purchases.
-- Assisted in troubleshooting and resolving application issues.
+ 
 ##  Additional Skills
 - Programming Languages: PHP, Java, Kotlin, Python
 - Web Development: HTML, CSS, JavaScript 
 - Database: MySQL, PostgreSQL  
 - Collaboration: Team player, effective communication
+
 ## Education
 ### Bachelor of Commerce
 *C.U.SHAH Commerce College* | *2017 to 2020* 
@@ -37,12 +33,19 @@ I have enhanced my Android development skills, placing a strong emphasis on acco
 ### 10th
 *SSC* | *2015* 
 
-## Projects
-### Alphabook App
-- Developed a AlphaBook application in Kotlin.
-- Android app for selling and reselling old books!  
-
+## Projects with Company
+### Sacmi Engineering PVT LTD 
+- Laser Cutting Job Works And Fabrication 
+### REMA ENGINEERS 
+- Laser Cutting Job Works And Fabrication 
+### L&T Construction
+- Door and Laser Cutting
+### Reliance
+- Laser Cutting Job Works And Fabrication
+### RUNWAL Group
+- Laser Cutting Job Works And Fabrication
+ 
 ## Contact
 - Email: vishalprajapati0901@gmail.com
 - Address: 57, Shivnadan Society, Manohar Villa, Nikol Naroda Road, Ahmedabad 
-- Phone No.: 7340382910
+- Phone No : 7340382910
