@@ -5,29 +5,34 @@
 Passionate Android Developer with 1 year of experience in designing and implementing innovative mobile applications using Java and Kotlin. Proven ability to collaborate effectively with cross-functional teams to deliver high-quality solutions. Strong focus on accountability, organization, and continuous skill enhancement in Android development. I am enthusiastically seeking new opportunities to further my career and contribute to impactful projects.
 
 ## Skills
-- Programming Languages: Java, Kotlin
-- Android Development: Android Studio, SDK, Material Design
-- UI/UX Design: XML Layouts, ConstraintLayout
-- Database: SQLite, Room Persistence Library
-- Networking: Retrofit, Volley
-- Version Control: Git
-- Dependency Injection: Koin, Dagger, Hilt
-- Architecture Patterns: MVVM, MVC
-- Design Principles: SOLID
+ - Programming Languages: Java, Kotlin
+ - Android Development: Android Studio, SDK, Material Design
+ - UI/UX Design: XML Layouts, ConstraintLayout
+ - Database: SQLite, Room Persistence Library
+ - Networking: Retrofit, Volley
+ - Version Control: Git
+ - Dependency Injection: Koin, Dagger, Hilt
+ - Architecture Patterns: MVVM, MVC
+ - Design Principles: SOLID
+ - Camera: Camera, Camera2 API, USB Camera
+ - AI & Machine Learning: Face Detection, Object Detection, YOLOv8 Models
 
 ## Work Experience
 ### Junior Android Developer | Teksun Inc 
-*Motera Ahmedabad* | *Jan 2024* | *Present*
- - Developed and maintained Android applications using Java and Kotlin.
- - Worked extensively with Android Studio and SDK to design and implement user-friendly mobile applications.
- - Followed Material Design guidelines to create consistent and visually appealing user interfaces.
- - Designed and implemented complex UI components using XML Layouts and ConstraintLayout.
- - Managed local data storage using SQLite and Room Persistence Library.
- - Integrated third-party APIs and handled network operations using Retrofit and Volley.
- - Utilized Git for version control to ensure smooth collaboration and code management.
- - Applied dependency injection using Koin, Dagger, and Hilt to maintain clean and modular code.
- - Implemented MVVM and MVC architecture patterns for scalable and maintainable applications.
- - Follow SOLID design principles to enhance code quality and maintainability.
+*Motera Ahmedabad* | *Jan 2024* | *Present* 
+- Developed and maintained Android applications using Java and Kotlin.
+- Worked extensively with Android Studio and SDK to design and implement user-friendly mobile applications.
+- Followed Material Design guidelines to create consistent and visually appealing user interfaces.
+- Designed and implemented complex UI components using XML Layouts and ConstraintLayout.
+- Managed local data storage using SQLite and Room Persistence Library.
+- Integrated third-party APIs and handled network operations using Retrofit and Volley.
+- Utilized Git for version control to ensure smooth collaboration and code management.
+- Applied dependency injection using Koin, Dagger, and Hilt to maintain clean and modular code.
+- Implemented MVVM and MVC architecture patterns for scalable and maintainable applications.
+- Followed SOLID design principles to enhance code quality and maintainability.
+- Worked with Camera and Camera2 APIs to integrate advanced camera features.
+- Implemented AI-based features like face detection, object detection, and YOLOv8 models for real-time processing.
+- Integrated MQTT and WebSocket for real-time communication and efficient data transfer.
 
 ### Android Developer | Infraveo Technology 
 *Iskon Ahmedabad* | *July 2023 to August  2023*
