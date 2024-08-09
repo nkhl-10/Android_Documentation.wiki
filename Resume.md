@@ -16,13 +16,27 @@ Passionate Android Developer with 1 year of experience in designing and implemen
 - Design Principles: SOLID
 
 ## Work Experience
+### Android Developer | Praxware Technology 
+*Panchwati Ahmedabad* | *July 2022 To July 2023*
+
 ### Android Developer | Infraveo Technology 
 *Iskon Ahmedabad* | *July 2023 to August  2023*
 - Developed and maintained Android applications using Java and Kotlin.
 - Collaborated with UX/UI designers to implement visually appealing interfaces.
 - Integrated RESTful APIs for data retrieval and synchronization.
-### Junior Android Developer | Praxware Technology 
-*Panchwati Ahmedabad* | *July 2022 To July 2023*
+
+### Junior Android Developer | Teksun Inc 
+*Motera Ahmedabad* | *Jan 2024* | *Present*
+ - Developed and maintained Android applications using Java and Kotlin.
+ - Worked extensively with Android Studio and SDK to design and implement user-friendly mobile applications.
+ - Followed Material Design guidelines to create consistent and visually appealing user interfaces.
+ - Designed and implemented complex UI components using XML Layouts and ConstraintLayout.
+ - Managed local data storage using SQLite and Room Persistence Library.
+ - Integrated third-party APIs and handled network operations using Retrofit and Volley.
+ - Utilized Git for version control to ensure smooth collaboration and code management.
+ - Applied dependency injection using Koin, Dagger, and Hilt to maintain clean and modular code.
+ - Implemented MVVM and MVC architecture patterns for scalable and maintainable applications.
+ - Follow SOLID design principles to enhance code quality and maintainability.
 
 ## Projects
 ### Alphabook App
