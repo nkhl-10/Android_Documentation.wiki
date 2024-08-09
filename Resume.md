@@ -29,9 +29,9 @@ I have enhanced my Android development skills, placing a strong emphasis on acco
 - Collaboration: Team player, effective communication
 ## Education
 ### Bachelor of Computer Application
-*Rudra Goswami College of Computer Application* | *2020 to 2023*
+*Gujarat University* | *2020 to 2023*
 ### Master of Computer Application
-*R. B. INSTITUTE* | *2023 to 2025*
+*Gujarat Technological University* | *2023 to 2025*
 ## Projects
 ### Alphabook App
 - Developed a AlphaBook application in Kotlin.
