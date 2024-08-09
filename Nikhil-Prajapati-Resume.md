@@ -50,12 +50,39 @@ Passionate Android Developer with 1 year of experience in designing and implemen
 
 ## Projects
 ### Alphabook App
-- Developed a AlphaBook application in Kotlin.
+- Developed an AlphaBook application in JAVA.
 - Android app for selling and reselling old books! 
-- Contributed to the development of Android apps, focusing on performance and user experience.
-- Implemented features such as push notifications and in-app purchases.
-- Assisted in troubleshooting and resolving application issues.
+- Contributed to the development of Android apps, focusing on performance and user experience.  
 - Link : [https://github.com/nkhl-10/alpha_book](https://github.com/nkhl-10/alpha_book)
+
+### Bluetooth Chat App
+Developed a Bluetooth Chat application in Koltin.
+- Android app enables users to connect and chat via Bluetooth within proximity.
+- Link : [https://github.com/nkhl-10/Bluetooth-Chat](https://github.com/nkhl-10/Bluetooth-Chat)
+
+### Android Navigation Framework
+- Developed an Android Navigation Framework using Kotlin.
+- Created a modular and reusable navigation structure to simplify navigation within Android applications.
+- Implemented deep linking, dynamic navigation graphs, and safe args for type-safe argument passing between fragments.
+- Link [https://github.com/nkhl-10/Android-Navigation-Framework](https://github.com/nkhl-10/Android-Navigation-Framework)
+
+### MVVM-DaggerHilt Project
+- Developed an Android application demonstrating the use of MVVM architecture combined with Dagger Hilt for dependency injection.
+- Implemented a clean and maintainable code structure using the MVVM pattern to separate concerns between UI and business logic.
+- Integrated Dagger Hilt to manage dependencies across the application, ensuring a modular and testable codebase.
+- Utilized Retrofit for network operations, along with LiveData and ViewModel for managing UI-related data in a lifecycle-conscious way.
+- Demonstrated best practices in Android development, including the use of Coroutines for asynchronous operations.
+- Link : [https://github.com/nkhl-10/MVVM-DaggerHilt](https://github.com/nkhl-10/MVVM-DaggerHilt)
+
+### Koin-MVVM Project
+- Developed an Android application using the MVVM architecture pattern combined with Koin for dependency injection.
+- Implemented a scalable and modular codebase, separating UI logic from business logic with the MVVM pattern.
+- Integrated Koin to manage dependencies, simplifying the setup and enhancing the testability of the application.
+- Utilized Retrofit for efficient network communication and LiveData along with ViewModel for responsive and lifecycle-aware UI components.
+- Employed Coroutines for managing asynchronous tasks, ensuring smooth and efficient app performance.
+- Demonstrated best practices in Android development with a focus on maintainability and ease of testing.
+
+### More Project check this link [https://github.com/nkhl-10](https://github.com/nkhl-10)
 
 ##  Additional Skills
 - Programming Languages: PHP, Java, Kotlin, Python
