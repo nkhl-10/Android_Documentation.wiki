@@ -10,6 +10,7 @@ I have enhanced my Android development skills, placing a strong emphasis on acco
 - Database: SQLite, Room Persistence Library
 - Networking: Retrofit, Volley
 - Version Control: Git
+
 ## Work Experience
 ### Android Developer | Infraveo Technology 
 *Iskon Ahmedabad* | *July 2023 to August  2023*
@@ -18,6 +19,10 @@ I have enhanced my Android development skills, placing a strong emphasis on acco
 - Integrated RESTful APIs for data retrieval and synchronization.
 ### Junior Android Developer | Praxware Technology 
 *Panchwati Ahmedabad* | *July 2022 To July 2023*
+## Projects
+### Alphabook App
+- Developed a AlphaBook application in Kotlin.
+- Android app for selling and reselling old books! 
 
 - Contributed to the development of Android apps, focusing on performance and user experience.
 - Implemented features such as push notifications and in-app purchases.
@@ -32,10 +37,6 @@ I have enhanced my Android development skills, placing a strong emphasis on acco
 *Gujarat University* | *2020 to 2023*
 ### Master of Computer Application
 *Gujarat Technological University* | *2023 to 2025*
-## Projects
-### Alphabook App
-- Developed a AlphaBook application in Kotlin.
-- Android app for selling and reselling old books! 
 ## Certifications
 - Android Developer in JAVA (Praxware Technology)
 - Kotlin for Android Developers (Infraveo Technology)
