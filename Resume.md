@@ -9,7 +9,7 @@ Passionate Android Developer with 1 year of experience in designing and implemen
  - Android Development: Android Studio, SDK, Material Design
  - UI/UX Design: XML Layouts, ConstraintLayout
  - Database: SQLite, Room Persistence Library
- - Networking: Retrofit, Volley
+ - Networking: Retrofit, MQTT, WebSocket
  - Version Control: Git
  - Dependency Injection: Koin, Dagger, Hilt
  - Architecture Patterns: MVVM, MVC
