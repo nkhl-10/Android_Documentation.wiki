@@ -2,8 +2,7 @@
 *Android Developer*
 
 ## Summary
-Passionate Android Developer with expertise in Java and Kotlin. Proven experience in designing and implementing innovative mobile applications. Adept at collaborating with cross-functional teams to deliver high-quality solutions.
-I have enhanced my Android development skills, placing a strong emphasis on accountability and organization. Now, I'm eagerly seeking a new job in the field, armed with enthusiasm and optimism for my first professional role.
+Passionate Android Developer with 1 year of experience in designing and implementing innovative mobile applications using Java and Kotlin. Proven ability to collaborate effectively with cross-functional teams to deliver high-quality solutions. Strong focus on accountability, organization, and continuous skill enhancement in Android development. I am enthusiastically seeking new opportunities to further my career and contribute to impactful projects.
 
 ## Skills
 - Programming Languages: Java, Kotlin
