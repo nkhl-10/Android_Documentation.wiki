@@ -96,4 +96,3 @@ Passionate Android Developer with 1 year of experience in designing and implemen
 ## Contact
 - Email: nikboy010@gmail.com
 - LinkedIn: [Nikhil Prajapati LinkedIn Profile](https://www.linkedin.com/in/nikhil-prajapati-5076a0210/)
-- Phone No.: [9530301242](9530301242)
