@@ -55,7 +55,7 @@ Passionate Android Developer with 1 year of experience in designing and implemen
 - Contributed to the development of Android apps, focusing on performance and user experience.
 - Implemented features such as push notifications and in-app purchases.
 - Assisted in troubleshooting and resolving application issues.
-[Link](https://github.com/nkhl-10/alpha_book)
+- [Link](https://github.com/nkhl-10/alpha_book)
 
 ##  Additional Skills
 - Programming Languages: PHP, Java, Kotlin, Python
