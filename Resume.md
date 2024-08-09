@@ -1,8 +1,10 @@
 # Nikhil Prajapati 
 *Android Developer*
+
 ## Summary
 Passionate Android Developer with expertise in Java and Kotlin. Proven experience in designing and implementing innovative mobile applications. Adept at collaborating with cross-functional teams to deliver high-quality solutions.
 I have enhanced my Android development skills, placing a strong emphasis on accountability and organization. Now, I'm eagerly seeking a new job in the field, armed with enthusiasm and optimism for my first professional role.
+
 ## Skills
 - Programming Languages: Java, Kotlin
 - Android Development: Android Studio, SDK, Material Design
@@ -22,24 +24,27 @@ I have enhanced my Android development skills, placing a strong emphasis on acco
 - Integrated RESTful APIs for data retrieval and synchronization.
 ### Junior Android Developer | Praxware Technology 
 *Panchwati Ahmedabad* | *July 2022 To July 2023*
+
 ## Projects
 ### Alphabook App
 - Developed a AlphaBook application in Kotlin.
 - Android app for selling and reselling old books! 
-
 - Contributed to the development of Android apps, focusing on performance and user experience.
 - Implemented features such as push notifications and in-app purchases.
 - Assisted in troubleshooting and resolving application issues.
+
 ##  Additional Skills
 - Programming Languages: PHP, Java, Kotlin, Python
 - Web Development: HTML, CSS, JavaScript 
 - Database: MySQL, PostgreSQL  
 - Collaboration: Team player, effective communication
+
 ## Education
 ### Bachelor of Computer Application
 *Gujarat University* | *2020 to 2023*
 ### Master of Computer Application
 *Gujarat Technological University* | *2023 to 2025*
+
 ## Certifications
 - Android Developer in JAVA (Praxware Technology)
 - Kotlin for Android Developers (Infraveo Technology)
