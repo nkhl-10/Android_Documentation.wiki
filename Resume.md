@@ -37,8 +37,8 @@ I have enhanced my Android development skills, placing a strong emphasis on acco
 - Developed a AlphaBook application in Kotlin.
 - Android app for selling and reselling old books! 
 ## Certifications
-- Android Developer Nanodegree (Udacity)
-- Kotlin for Android Developers (Coursera)
+- Android Developer in JAVA (Praxware Technology)
+- Kotlin for Android Developers (Infraveo Technology)
 ## GitHub
 [Nikhil Prajapati GitHub Profile](https://github.com/nkhl-10)
 
