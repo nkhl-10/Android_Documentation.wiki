@@ -10,6 +10,9 @@ I have enhanced my Android development skills, placing a strong emphasis on acco
 - Database: SQLite, Room Persistence Library
 - Networking: Retrofit, Volley
 - Version Control: Git
+- Dependency Injection: Koin, Dagger, Hilt
+- Architecture Patterns: MVVM, MVC
+- Design Principles: SOLID
 
 ## Work Experience
 ### Android Developer | Infraveo Technology 
