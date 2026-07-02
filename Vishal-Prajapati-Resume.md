@@ -26,8 +26,12 @@ Good at machine operation, drawing understanding, and teamwork.
 ## Work Experience
 
 ### CNC Laser Operator & AutoCAD Draftsman  
+**OGS Laser Tech – Ahmedabad**  
+*Jun 2026 - Present*
+
+### CNC Laser Operator & AutoCAD Draftsman  
 **Radiant Passive Fire Systems – Ahmedabad**  
-*Dec 2023 – Present*  
+*Dec 2023 – June 2026*  
 - Operate CNC laser cutting machine  
 - Prepare AutoCAD 2D drawings  
 - Work on fire safety doors  
